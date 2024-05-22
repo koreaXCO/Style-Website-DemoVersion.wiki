@@ -66,7 +66,7 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 
 ## 04. 기능
   📄[*start*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B8%B0%EB%8A%A51-%7C-start) <br>
-  📄[*home*]()<br>
+  📄[*home*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B8%B0%EB%8A%A52-%7C--home)<br>
   📄[*css*]()<br>
   📄[*api*]()<br>
   📄[*javascript*]()<br>
