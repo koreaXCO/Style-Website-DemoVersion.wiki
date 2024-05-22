@@ -21,7 +21,7 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 여기에 모아영 프로젝트에 참여하는 방법을 작성합니다.
 
 ## 06 Contributor
-@yyj33
+@yyj33<br>
 @DaeguShiba
 
 ## 07 라이선스
