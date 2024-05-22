@@ -59,7 +59,7 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 
 <br>
 
-&nbsp;&nbsp;⭐**ㅇㅇ**
+&nbsp;&nbsp;⭐**계획**
 
 <br>
 
