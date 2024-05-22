@@ -29,11 +29,11 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 
 ## 03. 기능
   [*1. start 화면*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B8%B0%EB%8A%A5-%7C--Home-%ED%99%94%EB%A9%B4) <br>
-  [*2. home *]()<br>
-  [*3. css *]()<br>
-  [*4. api *]()<br>
-  [*5. javascript *]()<br>
-  [*6. chat bot *]()<br>
+  [*2. home*]()<br>
+  [*3. css*]()<br>
+  [*4. api*]()<br>
+  [*5. javascript*]()<br>
+  [*6. chat bot*]()<br>
 
 ## 04. 기여자
 @yyj33<br>
