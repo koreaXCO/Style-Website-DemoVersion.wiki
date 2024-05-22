@@ -28,9 +28,9 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 <br>
 
 ## 03. 초기 디자인 구상
-<br>
-_⭐개요<br>
- 
+<blockquote>
+⭐개요<br>
+</blockquote>
 
   
 
