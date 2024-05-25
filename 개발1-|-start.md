@@ -20,4 +20,4 @@
         transform: translateY(100vh);
         opacity: 0;
     }
-}```
+}
