@@ -98,6 +98,8 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 @yyj33<br>
 @DaeguShiba
 
+📄[역할분담]()<br>
+
 ## 07. 라이선스
 MIT License
 
