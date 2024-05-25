@@ -98,7 +98,7 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 @yyj33<br>
 @DaeguShiba
 
-📑[역할분담]()<br>
+📑[역할분담](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EC%97%AD%ED%95%A0%EB%B6%84%EB%8B%B4)<br>
 
 ## 07. 라이선스
 MIT License
