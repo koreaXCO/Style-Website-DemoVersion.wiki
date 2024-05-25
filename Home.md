@@ -105,5 +105,5 @@ MIT License
 
 ## 08. 참고자료
 웹 사이트에 눈을 내려보자. https://youtu.be/3CuUmy7jX6k?si=vSXGLuwPKMPD6BKa <br>
-chatGPT 이용 <br>
+chatGPT 이용. https://chatgpt.com/g/g-FvT4UOsoA-caesgpt?oai-dm=1<br>
 
