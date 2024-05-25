@@ -2,7 +2,7 @@
 
 🖥️ 뒷 배경 글자 내리는 코드
 
-``
+```
 .snowflake {
     width: 30px;
     height: 10px;
@@ -20,4 +20,4 @@
         transform: translateY(100vh);
         opacity: 0;
     }
-}``
+}```
