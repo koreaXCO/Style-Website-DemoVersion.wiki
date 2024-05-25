@@ -1,1 +1,1 @@
-![image](https://github.com/koreaXCO/Style-Website-DemoVersion/assets/162940501/88cf3a22-c2da-4829-8851-e9e6a185303f)
+![image](https://github.com/koreaXCO/Style-Website-DemoVersion/assets/162940501/ba32ae2d-5337-4743-9dfe-3eca7dfa5fb3)
