@@ -83,12 +83,12 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 
 
 ## 04. 개발과정
-  📄[*start*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B8%B0%EB%8A%A51-%7C-start) <br>
-  📄[*home*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B8%B0%EB%8A%A52-%7C--home)<br>
-  📄[*css*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B8%B0%EB%8A%A53-%7C-css)<br>
-  📄[*api*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B8%B0%EB%8A%A54-%7C-api)<br>
-  📄[*javascript*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B8%B0%EB%8A%A55-%7C-Javascript)<br>
-  📄[*chat bot*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B8%B0%EB%8A%A56-%7C-chat-bot)<br>
+  📄[*start*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B0%9C%EB%B0%9C%EA%B3%BC%EC%A0%951-%7C-start) <br>
+  📄[*home*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B0%9C%EB%B0%9C%EA%B3%BC%EC%A0%952-%7C--home)<br>
+  📄[*css*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B0%9C%EB%B0%9C%EA%B3%BC%EC%A0%953-%7C-css)<br>
+  📄[*api*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B0%9C%EB%B0%9C%EA%B3%BC%EC%A0%954-%7C-api)<br>
+  📄[*javascript*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B0%9C%EB%B0%9C%EA%B3%BC%EC%A0%955-%7C-Javascript)<br>
+  📄[*chat bot*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B0%9C%EB%B0%9C%EA%B3%BC%EC%A0%956-%7C-chat-bot)<br>
 
 개발기간: 24.05.10~5.28
   
