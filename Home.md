@@ -66,6 +66,8 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 <br>
 
 &nbsp;&nbsp;⭐**초기 설정**
+![image](https://github.com/koreaXCO/Style-Website-DemoVersion/assets/162940501/fb7a5cb7-bc76-4f8f-bd59-06f8d79d450a)
+
 
 <br>
 
