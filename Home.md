@@ -90,7 +90,7 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
   📄[*javascript*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B0%9C%EB%B0%9C%EA%B3%BC%EC%A0%955-%7C-Javascript)<br>
   📄[*chat bot*](https://github.com/koreaXCO/Style-Website-DemoVersion/wiki/%EA%B0%9C%EB%B0%9C%EA%B3%BC%EC%A0%956-%7C-chat-bot)<br>
 
-개발기간: 24.05.10~5.28
+*개발기간: 24.05.10~5.28*
   
 <br>
 
