@@ -102,4 +102,5 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 MIT License
 
 ## 08. 참고자료
+https://youtu.be/3CuUmy7jX6k?si=vSXGLuwPKMPD6BKa 
 
