@@ -102,7 +102,7 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 
 ## 07. 브런치관리
 💡 Github-flow 방식
-![image](![image](https://github.com/koreaXCO/Style-Website-DemoVersion/assets/162940501/454320bf-d448-46f3-a83e-58b3cd012867))
+![image](https://github.com/koreaXCO/Style-Website-DemoVersion/assets/162940501/7684ad9d-39b9-4bbd-87b0-9e6592ac13ce)
 master: 상시배포<br>
 feature: 그 이외 모든것(기능 개발,수정,버그 수정 등)
 
