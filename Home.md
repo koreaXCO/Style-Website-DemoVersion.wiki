@@ -67,9 +67,9 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 
 &nbsp;&nbsp;⭐**초기 설정**
 ![image](https://github.com/koreaXCO/Style-Website-DemoVersion/assets/162940501/fb7a5cb7-bc76-4f8f-bd59-06f8d79d450a)
-1. 시작화면과 메인화면을 따로 만들어서 시작화면에서 홈페이지의 정체성을 보여주는 이미지로 꾸미기(이떄 애니메이션 추가할 것)
-2. 인덱스는 CSS / API / Javascript / chat bot 순으로 하기
-3. Css 
+- 시작화면과 메인화면을 따로 만들어서 시작화면에서 홈페이지의 정체성을 보여주는 이미지로 꾸미기(이떄 애니메이션 추가할 것)
+- 인덱스는 CSS / API / Javascript / chat bot 순으로 하기
+- Css 
 
 <br>
 
