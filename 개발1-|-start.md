@@ -23,9 +23,16 @@
         opacity: 0;
     }
 }
+```
+
+
+
+
+
 
 .js
 ```
+
 const MIN_DURATION = 10;
 
 const body = document.querySelector("body");
@@ -58,3 +65,4 @@ for (let index=0; index<50; index++){
         makeSnowflake('API');
     }, 500*index);
 }
+```
