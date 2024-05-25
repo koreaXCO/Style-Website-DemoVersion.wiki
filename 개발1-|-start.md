@@ -66,3 +66,47 @@ for (let index=0; index<50; index++){
     }, 500*index);
 }
 ```
+
+🖥️ 3D 카드 구현
+.css
+
+```
+.container {
+    width: 220px;
+    height: 310px;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+  .card {
+    width: 220px;
+    height: 310px;
+    background-image: url(../images/spaceman.png);
+    background-size: cover;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5); /* 여기에 box-shadow 속성 추가 */
+}
+
+```
+
+.js
+
+```
+var container = document.querySelector('.container')
+var card = document.querySelector('.card')
+
+container.addEventListener('mousemove', function(e){
+    var rect = container.getBoundingClientRect();
+    var x = e.clientX - rect.left;
+    var y = e.clientY - rect.top;
+
+    var rotateY = -1/5 * x + 20;
+    var rotateX = 4/30 * y - 20;
+    card.style = `transform : perspective(350px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+})
+
+container.addEventListener('mouseout', function(){
+    card.style = 'transform : perspective(350px) rotateY(0deg) rotateX(0deg)';
+})
+
+```
