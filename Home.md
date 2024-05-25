@@ -69,7 +69,15 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
 ![image](https://github.com/koreaXCO/Style-Website-DemoVersion/assets/162940501/fb7a5cb7-bc76-4f8f-bd59-06f8d79d450a)
 - 시작화면과 메인화면을 따로 만들어서 시작화면에서 홈페이지의 정체성을 보여주는 이미지로 꾸미기(이떄 애니메이션 추가할 것)
 - 인덱스는 CSS / API / Javascript / chat bot 순으로 하기
-- Css 
+- css와 API는 갤러리 3X3 갤러리 형식으로 나타내고, JavaScript는 목차형식으로 하기
+- css는 정적 이미지였다가, 마우스를 올리면 애니메이션이 동작 되도록 하기
+- css 각 이미지를 클릭하면, 해당 애니메이션의 코드를 알려주는 페이지로 이동하기
+- API는 해당 코드와 관련된 이미지를 삽입하고, 이미지를 클릭하면 해당 API 코드를 알려주는 페이지로 이동하기 
+- JavaScript는 목차를 클릭하면 해당 JS코드를 알려주는 페이지로 이동하기
+- chat bot은 □위치선정(MAIN.html의 사이드바 형식)vs(MAIN.html의 다른 세션 형식)
+             □학습유무(GPT API로 기존의 3.5터보)vs(GPT API 학습 코드 전용봇)
+             □디자인 구성요소( 채팅 방식 )vs( 안내 방식 ) 
+ 어떤 걸로 할지 만들면서 논의하기.
 
 <br>
 
