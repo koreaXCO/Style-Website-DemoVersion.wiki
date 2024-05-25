@@ -15,6 +15,38 @@
 <br>
 
 🖥️애니메이션 추가<br>
+```
+@keyframes zoomInAnimation {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.zoom-in {
+  
+  width: 150px;
+  height: 150px;
+  background-image: url('star6.png');
+  background-size: cover;
+  background-color: transparent;
+  animation: zoomInAnimation 5s linear infinite;
+  position: absolute;
+  top: 15%;
+  left: 22%;
+  transform: translate(-50%, -50%);
+  transform-origin: center center;
+  
+}
+
+```
+
+이외에도 9가지 애니메이션 코드 삽입
+
+<br>
+
 🖥️돋보기 아이콘 추가<br>
 🖥️애니메이션 코드 창<br>
 
