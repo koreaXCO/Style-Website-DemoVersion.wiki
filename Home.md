@@ -80,7 +80,7 @@ SPACECODE는 코딩 초보자도 쉽게 프론트엔드 디자인을 구현할 �
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 어떤 걸로 할지 만들면서 논의하기
 
 <br>
-## 04. 개발계획 & 주차별 과정
+## 04. 개발계획/제작과정(시간순)
 
 <br>
 
